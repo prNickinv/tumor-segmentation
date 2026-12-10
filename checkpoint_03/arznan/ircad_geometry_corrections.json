@@ -1,0 +1,2710 @@
+{
+  "format_version": 1,
+  "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+  "verified_on": "2026-11-08",
+  "method": "All DICOM slice headers checked; at least five full axial slices per case match after index mapping and any explicitly recorded reference-only intensity transform. Full-volume checks are identified per case.",
+  "scope": "Geometry of MSD train liver_28 through liver_47, for both imagesTr and labelsTr. No voxel values or source files modified.",
+  "coordinate_frame": "Geometry of the reference IRCAD DICOM export; its zero origins are not independently recovered original scanner positions.",
+  "official_archive": {
+    "url": "https://msd-for-monai-eu.s3.eu-west-2.amazonaws.com/Task03_Liver.tar",
+    "md5_at_download": "a90ec6c4aa7f6a3d087205e23d4e6397",
+    "expected_md5": "a90ec6c4aa7f6a3d087205e23d4e6397",
+    "all_40_local_ct_and_masks_identical_to_archive": true
+  },
+  "cases": {
+    "liver_28": {
+      "case_id": "liver_28",
+      "ircad_case": 1,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.1&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.1/PATIENT_DICOM.zip",
+      "archive_sha256": "6a25dfaf2f96d3ee9eeae405983364a8768e290125888700a9d0dd8845e56fb1",
+      "expected_shape": [
+        512,
+        512,
+        129
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.569999992847443,
+          0.0,
+          0.0,
+          -291.26999634504335
+        ],
+        [
+          0.0,
+          0.569999992847443,
+          0.0,
+          -291.26999634504335
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418595,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.569999992847443,
+        0.569999992847443,
+        1.6000000238418595
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.569999992847443,
+        0.569999992847443
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418595
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 129,
+      "dicom_slice_geometry_max_residual_mm": 6.252776074688882e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_voxel_count": 33816576,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0.0,
+      "verification": "full_volume_exact_hu_match",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "source_nifti_sha256": {
+        "imagesTr": "d03f3b1f10876b0ae27723867abdd222510944144e5ee15ade5be506b4f58bd3",
+        "labelsTr": "3206897a8f61e7556ca387cc78e4d4b1a9eeba978b4e9a63ed09e74d5783e89b"
+      }
+    },
+    "liver_29": {
+      "case_id": "liver_29",
+      "ircad_case": 2,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.2&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.2/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        172
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.782000005245209,
+          0.0,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.782000005245209,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418595,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.6000000238418595
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.782000005245209,
+        0.782000005245209
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418595
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 172,
+      "dicom_slice_geometry_max_residual_mm": 6.821210263296962e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        42,
+        85,
+        128,
+        171
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        42,
+        85,
+        128,
+        171
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0,
+      "source_nifti_sha256": {
+        "imagesTr": "8bee03d5d5f12e1f3c002e682bafa78995b6a025734d1430d72392e5c4d25e5e",
+        "labelsTr": "aa1c9e6e2ec2473d374a74f9b1c41261ba0c20908ea38d4c8e2048519b3b3457"
+      }
+    },
+    "liver_30": {
+      "case_id": "liver_30",
+      "ircad_case": 3,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.3&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.3/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        200
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.625,
+          0.0,
+          0.0,
+          -319.375
+        ],
+        [
+          0.0,
+          0.625,
+          0.0,
+          -319.375
+        ],
+        [
+          0.0,
+          0.0,
+          1.25,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.625,
+        0.625,
+        1.25
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.625,
+        0.625
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.25
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 200,
+      "dicom_slice_geometry_max_residual_mm": 0.0,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        49,
+        99,
+        149,
+        199
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        49,
+        99,
+        149,
+        199
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0,
+      "source_nifti_sha256": {
+        "imagesTr": "90b5a81259d9603dd622248d2c207bb431608dd8cd85faf0ac797126a58f39a3",
+        "labelsTr": "a9d76f9f6b54ae57b451028a64f616df9eae5414450240565f08fb7a26e937de"
+      }
+    },
+    "liver_31": {
+      "case_id": "liver_31",
+      "ircad_case": 4,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.4&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.4/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        91
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.742187976837158,
+          0.0,
+          0.0,
+          -379.2580561637877
+        ],
+        [
+          0.0,
+          0.742187976837158,
+          0.0,
+          -379.2580561637877
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.742187976837158,
+        0.742187976837158,
+        2.0
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.742187976837158,
+        0.742187976837158
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 91,
+      "dicom_slice_geometry_max_residual_mm": 0.0,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        22,
+        45,
+        67,
+        90
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        22,
+        45,
+        67,
+        90
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0,
+      "source_nifti_sha256": {
+        "imagesTr": "86c8f3b6ef777ef98f900c85676e5585b3298ecc53b827bccf7a53fde8b51cec",
+        "labelsTr": "b80998498bf9fb1210ee6690432fab58cd9dc1eeb06fe84c74b881922eedb8d9"
+      }
+    },
+    "liver_32": {
+      "case_id": "liver_32",
+      "ircad_case": 5,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.5&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.5/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        139
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.782000005245209,
+          0.0,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.782000005245209,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.0,
+          1.600000023841855,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.600000023841855
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.782000005245209,
+        0.782000005245209
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.600000023841855
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 139,
+      "dicom_slice_geometry_max_residual_mm": 8.526512829121202e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        34,
+        69,
+        103,
+        138
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        34,
+        69,
+        103,
+        138
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0,
+      "source_nifti_sha256": {
+        "imagesTr": "5ba7a9c3d4d90574249ecb0f75599ac153bdd6059ba2c072fd0728bd29ad8861",
+        "labelsTr": "c4d4f039b4dc4f0dfe86e631e5112a58e225fe90c7295512634f661d1a4fbb85"
+      }
+    },
+    "liver_33": {
+      "case_id": "liver_33",
+      "ircad_case": 6,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.6&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.6/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        135
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.782000005245209,
+          0.0,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.782000005245209,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418581,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.6000000238418581
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.782000005245209,
+        0.782000005245209
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418581
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 135,
+      "dicom_slice_geometry_max_residual_mm": 5.115907697472721e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        33,
+        67,
+        100,
+        134
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        33,
+        67,
+        100,
+        134
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0,
+      "source_nifti_sha256": {
+        "imagesTr": "cd530ad29264b2cc1f06d8debff5737f9380aea74771272eb789ef8ac686272a",
+        "labelsTr": "431a3dc895a3501a11614f78b8130bda735b1df9c8d32902c2c38110e587fd89"
+      }
+    },
+    "liver_34": {
+      "case_id": "liver_34",
+      "ircad_case": 7,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.7&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.7/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        151
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.782000005245209,
+          0.0,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.782000005245209,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.0,
+          1.60000002384186,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.60000002384186
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.782000005245209,
+        0.782000005245209
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.60000002384186
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 151,
+      "dicom_slice_geometry_max_residual_mm": 6.821210263296962e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        37,
+        75,
+        112,
+        150
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        37,
+        75,
+        112,
+        150
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0,
+      "source_nifti_sha256": {
+        "imagesTr": "638d2eab9f3f8d9644a275a81d6a291687faaeb7eee261bd962a0171b604779a",
+        "labelsTr": "0d4d5d7a6dcc5854d5feb7dfdb5454b966b0fff372248aefde8d493a369cc87b"
+      }
+    },
+    "liver_35": {
+      "case_id": "liver_35",
+      "ircad_case": 8,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.8&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.8/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        124
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.560999989509583,
+          0.0,
+          0.0,
+          -286.6709946393969
+        ],
+        [
+          0.0,
+          0.560999989509583,
+          0.0,
+          -286.6709946393969
+        ],
+        [
+          0.0,
+          0.0,
+          1.600000023841862,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.560999989509583,
+        0.560999989509583,
+        1.600000023841862
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.560999989509583,
+        0.560999989509583
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.600000023841862
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 124,
+      "dicom_slice_geometry_max_residual_mm": 8.242295734817162e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        30,
+        61,
+        92,
+        123
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        30,
+        61,
+        92,
+        123
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "clip_min_-1024",
+      "raw_different_voxel_count": 378514,
+      "raw_max_absolute_hu_error": 1024.0,
+      "verification": "five_full_slices_exact_match_after_lower_hu_clip_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "0dcb4b3cff4ba7517ab6ad1a7d94e6828c5f7bdbfaa751600a2e0fd2c60cbcd5",
+        "labelsTr": "bbe4be30806c5ab50685a55549ee0f3cc6d7e1c6003ac53570986eea876d63ab"
+      }
+    },
+    "liver_36": {
+      "case_id": "liver_36",
+      "ircad_case": 9,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.9&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.9/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        111
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.87304699420929,
+          0.0,
+          0.0,
+          -446.1270140409472
+        ],
+        [
+          0.0,
+          0.87304699420929,
+          0.0,
+          -446.1270140409472
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.87304699420929,
+        0.87304699420929,
+        2.0
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.87304699420929,
+        0.87304699420929
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 111,
+      "dicom_slice_geometry_max_residual_mm": 0.0,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        27,
+        55,
+        82,
+        110
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        27,
+        55,
+        82,
+        110
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "f83886e6fa37de0d6aaa9c9560c7288d59d928afae44bceb5c4a214cef7f1e82",
+        "labelsTr": "36e3f2fc4a2f0a00467573a68116cfe711b25e0321944be3c0e37805bf6de9cf"
+      }
+    },
+    "liver_37": {
+      "case_id": "liver_37",
+      "ircad_case": 10,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.10&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.10/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        122
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.736000001430511,
+          0.0,
+          0.0,
+          -376.09600073099114
+        ],
+        [
+          0.0,
+          0.736000001430511,
+          0.0,
+          -376.09600073099114
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418595,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.736000001430511,
+        0.736000001430511,
+        1.6000000238418595
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.736000001430511,
+        0.736000001430511
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418595
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 122,
+      "dicom_slice_geometry_max_residual_mm": 6.252776074688882e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        30,
+        60,
+        90,
+        121
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        30,
+        60,
+        90,
+        121
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "clip_min_-1024",
+      "raw_different_voxel_count": 441928,
+      "raw_max_absolute_hu_error": 1024.0,
+      "verification": "five_full_slices_exact_match_after_lower_hu_clip_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "85403c88031e097612bdd3091753f83fa2e84daa9bf1a4993b9a3e8a4e6da735",
+        "labelsTr": "719f8f1e26268544dd7bdaf4e66e7e4c1d8ac3bbe5599f05141422b7120d0406"
+      }
+    },
+    "liver_38": {
+      "case_id": "liver_38",
+      "ircad_case": 11,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.11&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.11/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        132
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.720000028610229,
+          0.0,
+          0.0,
+          -367.92001461982704
+        ],
+        [
+          0.0,
+          0.720000028610229,
+          0.0,
+          -367.92001461982704
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418548,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.720000028610229,
+        0.720000028610229,
+        1.6000000238418548
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.720000028610229,
+        0.720000028610229
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418548
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 132,
+      "dicom_slice_geometry_max_residual_mm": 8.810729923425242e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        32,
+        65,
+        98,
+        131
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        32,
+        65,
+        98,
+        131
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "clip_min_-1024",
+      "raw_different_voxel_count": 299307,
+      "raw_max_absolute_hu_error": 1024.0,
+      "verification": "five_full_slices_exact_match_after_lower_hu_clip_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "0dc57eed9b684532b40fa323275ff97e8dd33d86ae58f29c83c5e438f81e0fb1",
+        "labelsTr": "c08858024f9371464ff1fc24893fb7f37fcc346ceef190ccdf6d9dceca0777cc"
+      }
+    },
+    "liver_39": {
+      "case_id": "liver_39",
+      "ircad_case": 12,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.12&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.12/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        260
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.679687976837158,
+          0.0,
+          0.0,
+          -347.3205561637877
+        ],
+        [
+          0.0,
+          0.679687976837158,
+          0.0,
+          -347.3205561637877
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.679687976837158,
+        0.679687976837158,
+        1.0
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.679687976837158,
+        0.679687976837158
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 260,
+      "dicom_slice_geometry_max_residual_mm": 0.0,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        64,
+        129,
+        194,
+        259
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        64,
+        129,
+        194,
+        259
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "32c8d6b7e3a68e50a83a1734589c0c17a9c967822a0cf1f217e0f52d39e63ae6",
+        "labelsTr": "f38cf05632a11fe1e6007cbe556df2e50e75f3b50ace3d0d92f691b20db12b55"
+      }
+    },
+    "liver_40": {
+      "case_id": "liver_40",
+      "ircad_case": 13,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.13&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.13/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        122
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.671000003814697,
+          0.0,
+          0.0,
+          -342.8810019493102
+        ],
+        [
+          0.0,
+          0.671000003814697,
+          0.0,
+          -342.8810019493102
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418595,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.671000003814697,
+        0.671000003814697,
+        1.6000000238418595
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.671000003814697,
+        0.671000003814697
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418595
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 122,
+      "dicom_slice_geometry_max_residual_mm": 6.252776074688882e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        30,
+        60,
+        90,
+        121
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        30,
+        60,
+        90,
+        121
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "878802073a81da84b04319878914b4ad82e45010bf021a69380369950b5c6e66",
+        "labelsTr": "90facce6efc38dd2aaa4fcc3ec75adc45c0c561feaabe68454b8e2e435e0c329"
+      }
+    },
+    "liver_41": {
+      "case_id": "liver_41",
+      "ircad_case": 14,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.14&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.14/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        113
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.720000028610229,
+          0.0,
+          0.0,
+          -367.92001461982704
+        ],
+        [
+          0.0,
+          0.720000028610229,
+          0.0,
+          -367.92001461982704
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418572,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.720000028610229,
+        0.720000028610229,
+        1.6000000238418572
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.720000028610229,
+        0.720000028610229
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418572
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 113,
+      "dicom_slice_geometry_max_residual_mm": 5.684341886080801e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        28,
+        56,
+        84,
+        112
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        28,
+        56,
+        84,
+        112
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "9f0fac0d26bfab882941e840a7a4eef6dab9d35d19bc64e1e79e7ec5738503bc",
+        "labelsTr": "e5ec79c42475d308595a6108b3f48d231bfcba2d3692bbe773584f2d458d2fad"
+      }
+    },
+    "liver_42": {
+      "case_id": "liver_42",
+      "ircad_case": 15,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.15&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.15/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        125
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.782000005245209,
+          0.0,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.782000005245209,
+          0.0,
+          -399.6020026803018
+        ],
+        [
+          0.0,
+          0.0,
+          1.600000023841855,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.782000005245209,
+        0.782000005245209,
+        1.600000023841855
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.782000005245209,
+        0.782000005245209
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.600000023841855
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 125,
+      "dicom_slice_geometry_max_residual_mm": 8.242295734817162e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        31,
+        62,
+        93,
+        124
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        31,
+        62,
+        93,
+        124
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "4bd473cfa6aaa69b9fe0fd16dc5f486849d45a25910f08d192550df0d0835647",
+        "labelsTr": "51296e96345dc8edf04e4ff16811a517853455f667ad4d5c4f2d0d382082d3f4"
+      }
+    },
+    "liver_43": {
+      "case_id": "liver_43",
+      "ircad_case": 16,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.16&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.16/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        155
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.698000013828278,
+          0.0,
+          0.0,
+          -356.6780070662501
+        ],
+        [
+          0.0,
+          0.698000013828278,
+          0.0,
+          -356.6780070662501
+        ],
+        [
+          0.0,
+          0.0,
+          1.6000000238418572,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.698000013828278,
+        0.698000013828278,
+        1.6000000238418572
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.698000013828278,
+        0.698000013828278
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.6000000238418572
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 155,
+      "dicom_slice_geometry_max_residual_mm": 5.684341886080801e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        38,
+        77,
+        115,
+        154
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        38,
+        77,
+        115,
+        154
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "c0e213022175829cc5bb988f3caa2f9002c951259f4a887cb05db96d9842c0aa",
+        "labelsTr": "b7c8dd62d2fa1ce93cfdcc591400b9b127b8cf106c9298c85209d3cc7acab118"
+      }
+    },
+    "liver_44": {
+      "case_id": "liver_44",
+      "ircad_case": 17,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.17&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.17/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        119
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.742999970912933,
+          0.0,
+          0.0,
+          -379.67298513650877
+        ],
+        [
+          0.0,
+          0.742999970912933,
+          0.0,
+          -379.67298513650877
+        ],
+        [
+          0.0,
+          0.0,
+          1.600000023841856,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.742999970912933,
+        0.742999970912933,
+        1.600000023841856
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.742999970912933,
+        0.742999970912933
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        1.600000023841856
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 119,
+      "dicom_slice_geometry_max_residual_mm": 7.105427357601002e-13,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        29,
+        59,
+        88,
+        118
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        29,
+        59,
+        88,
+        118
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "2b5891558365f2314bfc236be7642e63ac3a667d0f531d0f445c564ed88c6352",
+        "labelsTr": "bae2b7bd020758f72c8bd2d663a0b8473012f1cfbea5e1bdc09d78cfeda7d660"
+      }
+    },
+    "liver_45": {
+      "case_id": "liver_45",
+      "ircad_case": 18,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.18&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.18/PATIENT_DICOM.zip",
+      "archive_sha256": "6d500c2c6d7050c124e4d0cac076895ac0ad0779377c923b9ede8a6657fec931",
+      "expected_shape": [
+        512,
+        512,
+        74
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.742187976837158,
+          0.0,
+          0.0,
+          -379.2580561637877
+        ],
+        [
+          0.0,
+          0.742187976837158,
+          0.0,
+          -379.2580561637877
+        ],
+        [
+          0.0,
+          0.0,
+          2.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.742187976837158,
+        0.742187976837158,
+        2.5
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.742187976837158,
+        0.742187976837158
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        2.5
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 74,
+      "dicom_slice_geometry_max_residual_mm": 0.0,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_voxel_count": 19398656,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0.0,
+      "verification": "full_volume_exact_hu_match",
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "source_nifti_sha256": {
+        "imagesTr": "b1c37c7bb86bd8364c8ed839625ea6c12488ea07caad724f0206b16ad3ef4d65",
+        "labelsTr": "32758c831ed05591d423b6cd9b65c021b434a8d9d3c9e97a4430e6bc05f2f5f8"
+      }
+    },
+    "liver_46": {
+      "case_id": "liver_46",
+      "ircad_case": 19,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.19&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.19/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        124
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.703125,
+          0.0,
+          0.0,
+          -359.296875
+        ],
+        [
+          0.0,
+          0.703125,
+          0.0,
+          -359.296875
+        ],
+        [
+          0.0,
+          0.0,
+          4.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.703125,
+        0.703125,
+        4.0
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.703125,
+        0.703125
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 124,
+      "dicom_slice_geometry_max_residual_mm": 0.0,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        30,
+        61,
+        92,
+        123
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        30,
+        61,
+        92,
+        123
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "2772bb10a6bdc412b637b0e29b9b70476509781e9f02713d98573088f365b2ef",
+        "labelsTr": "9b275d91304143cefdece36200b9f0f125cacaa819040792085385cc27bf33d9"
+      }
+    },
+    "liver_47": {
+      "case_id": "liver_47",
+      "ircad_case": 20,
+      "source_page": "https://www.ircad.fr/research-and-development/data-sets/liver-segmentation-3d-ircadb-01/",
+      "source_url": "https://cloud.ircad.fr/index.php/s/JN3z7EynBiwYyjy/download?path=%2F3Dircadb1.20&files=PATIENT_DICOM.zip",
+      "retrieval_url": "https://cloud.ircad.fr/public.php/webdav/3Dircadb1.20/PATIENT_DICOM.zip",
+      "expected_shape": [
+        512,
+        512,
+        225
+      ],
+      "raw_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_affine_ras": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_ras": [
+        [
+          0.808593988418579,
+          0.0,
+          0.0,
+          -413.19152808189386
+        ],
+        [
+          0.0,
+          0.808593988418579,
+          0.0,
+          -413.19152808189386
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "spacing_mm": [
+        0.808593988418579,
+        0.808593988418579,
+        2.0
+      ],
+      "orientation_ras_codes": "RAS",
+      "dicom_pixel_spacing_row_col": [
+        0.808593988418579,
+        0.808593988418579
+      ],
+      "dicom_iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "dicom_step_lps": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "dicom_first_ipp_lps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dicom_slice_count": 225,
+      "dicom_slice_geometry_max_residual_mm": 0.0,
+      "dicom_pixel_spacing_constant": true,
+      "dicom_orientation_constant": true,
+      "dicom_to_nifti_transpose": [
+        0,
+        1,
+        2
+      ],
+      "dicom_to_nifti_flip": [
+        true,
+        true,
+        false
+      ],
+      "verified_dicom_slice_indices": [
+        0,
+        56,
+        112,
+        168,
+        224
+      ],
+      "verified_nifti_slice_indices": [
+        0,
+        56,
+        112,
+        168,
+        224
+      ],
+      "verified_voxel_count": 1310720,
+      "different_voxel_count": 0,
+      "max_absolute_hu_error": 0,
+      "reference_intensity_transform": "none",
+      "raw_different_voxel_count": 0,
+      "raw_max_absolute_hu_error": 0.0,
+      "verification": "five_full_slices_exact_hu_match_and_all_slice_headers",
+      "source_nifti_sha256": {
+        "imagesTr": "47c0050bf42a36d9fe2d6d4365e4c167ffe608e8035a9bc8e247c09b176e078e",
+        "labelsTr": "bade2e29cdf625bee6cfc2f59c70047083247cf8b6bc586e5400d876af19b594"
+      }
+    }
+  }
+}
