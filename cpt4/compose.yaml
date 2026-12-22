@@ -1,0 +1,49 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: tumor
+      POSTGRES_USER: tumor
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tumor -d tumor"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+  model_loader:
+    image: ${COMPOSE_PROJECT_NAME}-api:local
+    pull_policy: never
+    command: ["python", "-m", "app.ml.downloader"]
+    volumes:
+      - model_weights:/models
+
+  api:
+    image: ${COMPOSE_PROJECT_NAME}-api:local
+    build:
+      context: .
+      args:
+        APP_UID: ${APP_UID:-1000}
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    environment:
+      API_USERNAME: ${API_USERNAME:?Set API_USERNAME}
+      API_PASSWORD: ${API_PASSWORD:?Set API_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+      MASKS_DIR: /masks
+    depends_on:
+      db:
+        condition: service_healthy
+      model_loader:
+        condition: service_completed_successfully
+    volumes:
+      - model_weights:/models:ro
+      - masks:/masks
+
+volumes:
+  postgres_data:
+  masks:
+  model_weights:

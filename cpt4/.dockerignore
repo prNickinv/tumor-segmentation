@@ -1,0 +1,10 @@
+*
+!app/
+!app/**/*.py
+!pyproject.toml
+!poetry.lock
+!alembic.ini
+!migrations/
+!migrations/**/*.py
+!migrations/script.py.mako
+!models.json
