@@ -56,6 +56,7 @@ def test_access(client):
     assert versions == {"light_ml": "1.0.0", "other": "2.0.0"}
     assert client.get("/info").json()["models"] == models
     assert client.get("/health").status_code == 200
+    assert client.get("/stats").json() == {"calls": 0, "p50_ms": None, "p95_ms": None}
     assert client.get("/history").status_code == 401
     assert client.delete(f"/history/{uuid4()}").status_code == 401
     assert client.delete("/history").status_code == 401
@@ -94,6 +95,7 @@ def test_prediction(client, image, model, version, voxels):
     assert result["model_version"] == version
     assert result["tumor_voxels"] == voxels
     assert result["volume_cm3"] == pytest.approx(voxels * 0.006)
+    assert result["inference_ms"] >= 0
     assert client.get("/history").json() == {
         "total": 1,
         "limit": 20,
@@ -142,3 +144,16 @@ def test_delete_history(client, image, tmp_path):
     assert client.delete("/history").status_code == 204
     assert client.get("/history").json()["total"] == 0
     assert not list(masks.glob("*.nii.gz"))
+
+
+def test_stats(client, image):
+    predict(client, image, "light_ml")
+    predict(client, image, "other")
+    stats = client.get("/stats").json()
+    assert stats["calls"] == 2
+    assert stats["p50_ms"] >= 0
+    assert stats["p95_ms"] >= stats["p50_ms"]
+
+    first = client.get("/history").json()["items"][0]
+    assert client.delete(f"/history/{first['id']}").status_code == 204
+    assert client.get("/stats").json()["calls"] == 1

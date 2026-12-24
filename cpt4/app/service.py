@@ -1,3 +1,4 @@
+import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Lock
@@ -12,7 +13,7 @@ from sqlalchemy.orm import Session
 from .database import Prediction
 from .ml.registry import LoadedModel
 from .scan import read_scan
-from .schemas import HistoryFilters, HistoryPage, PredictionSummary
+from .schemas import HistoryFilters, HistoryPage, PredictionSummary, ServiceStats
 
 
 def get_history(session: Session, filters: HistoryFilters) -> HistoryPage:
@@ -34,6 +35,30 @@ def get_history(session: Session, filters: HistoryFilters) -> HistoryPage:
         limit=filters.limit,
         offset=filters.offset,
         items=[PredictionSummary.model_validate(row) for row in rows],
+    )
+
+
+def _percentile(values: list[float], percent: int) -> float:
+    # Берём ближайший индекс, без numpy.
+    index = (percent * (len(values) - 1)) // 100
+    return values[index]
+
+
+def get_stats(session: Session) -> ServiceStats:
+    times = [
+        float(value)
+        for value in session.scalars(
+            select(Prediction.inference_ms).where(Prediction.inference_ms.is_not(None))
+        )
+        if value is not None
+    ]
+    if not times:
+        return ServiceStats(calls=0, p50_ms=None, p95_ms=None)
+    ordered = sorted(times)
+    return ServiceStats(
+        calls=len(ordered),
+        p50_ms=round(_percentile(ordered, 50), 3),
+        p95_ms=round(_percentile(ordered, 95), 3),
     )
 
 
@@ -71,8 +96,10 @@ class PredictionService:
         selected = self.models[model]
         # Большие 3D-снимки обрабатываем по одному, чтобы не переполнять память.
         with self.lock:
+            started = time.perf_counter()
             image = read_scan(file)
             mask = selected.segmenter.predict(image)
+            inference_ms = round((time.perf_counter() - started) * 1000, 3)
             voxels = int(np.count_nonzero(mask.dataobj))
             voxel_mm3 = float(np.prod(image.header.get_zooms(), dtype=float))
             prediction = Prediction(
@@ -81,6 +108,7 @@ class PredictionService:
                 model_version=selected.version,
                 tumor_voxels=voxels,
                 volume_cm3=voxels * voxel_mm3 / 1000,
+                inference_ms=inference_ms,
             )
             path = self.mask_path(prediction.id)
             try:
