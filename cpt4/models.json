@@ -1,0 +1,10 @@
+{
+  "light_ml": {
+    "version": "1.0.0",
+    "release": "light_ml-v1.0.0",
+    "files": {
+      "stage1_liver_roi_5fold.joblib": "d086d9736a62f1d0db076f48e0de5ca261817a1b7d25222d8b9399fca1aceb6b",
+      "final_stage2_5fold.joblib": "df2b2cb8e38c15c21c589ea68942975c720aadb0d16942b8dd1ebf2bd7b86e22"
+    }
+  }
+}
