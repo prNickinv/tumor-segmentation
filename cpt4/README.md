@@ -35,7 +35,7 @@ docker compose exec api alembic current
 
 После сообщения `Application startup complete` выйдите из просмотра логов через Ctrl+C. Откройте [Swagger UI](http://127.0.0.1:8000/docs). Для входа нажмите **Authorize** и укажите `API_USERNAME` и `API_PASSWORD` из `.env`. Токен действует 6 часов. После повторного входа и перезапуска контейнеров история и маски остаются доступны.
 
-Остановить сервис можно командой `docker compose down`. Веса, история и маски сохраняются в отдельных томах Docker. В PostgreSQL записываются ID, время, имя и версия модели, число вокселей и объём. В старых записях версия будет `null`. Сама маска лежит в томе `masks`. Сервис не сохраняет исходную КТ или её имя в истории.
+Остановить сервис можно командой `docker compose down`. Веса, история и маски сохраняются в отдельных томах Docker. В PostgreSQL записываются ID, время, имя и версия модели, число вокселей, объём и время инференса. В старых записях версия и `inference_ms` будут `null`. Сама маска лежит в томе `masks`. Сервис не сохраняет исходную КТ или её имя в истории. Compose проверяет готовность API запросом `GET /health`.
 
 ## Загрузка и обновление весов
 
@@ -66,12 +66,19 @@ echo "$RESULT" | jq
 MASK_URL=$(echo "$RESULT" | jq -er .mask_url)
 curl -fsS "$BASE$MASK_URL" -H "Authorization: Bearer $TOKEN" -o mask.nii.gz
 curl -fsS "$BASE/history?model=light_ml&limit=10&offset=0" -H "Authorization: Bearer $TOKEN" | jq
+curl -fsS "$BASE/stats" | jq
 ```
 
 Ожидаемый ответ `GET /health`:
 
 ```json
 {"status": "ok"}
+```
+
+Ожидаемый ответ `GET /stats` после одного успешного `POST /forward` (считается из истории в БД, после перезапуска значения сохраняются):
+
+```json
+{"calls": 1, "p50_ms": 812.5, "p95_ms": 812.5}
 ```
 
 Ожидаемый ответ `POST /forward` (код `201`):
@@ -84,6 +91,7 @@ curl -fsS "$BASE/history?model=light_ml&limit=10&offset=0" -H "Authorization: Be
   "model_version": "1.0.0",
   "tumor_voxels": 1482,
   "volume_cm3": 2.964,
+  "inference_ms": 812.5,
   "mask_url": "/history/550e8400-e29b-41d4-a716-446655440000/mask"
 }
 ```
@@ -103,6 +111,7 @@ curl -fsS "$BASE/history?model=light_ml&limit=10&offset=0" -H "Authorization: Be
       "model_version": "1.0.0",
       "tumor_voxels": 1482,
       "volume_cm3": 2.964,
+      "inference_ms": 812.5,
       "mask_url": "/history/550e8400-e29b-41d4-a716-446655440000/mask"
     }
   ]
@@ -125,6 +134,7 @@ curl -fsS -X DELETE "$BASE/history" -H "Authorization: Bearer $TOKEN"
 | `GET /info` | Открытый | Описание сервиса, подключённых моделей и форматов |
 | `GET /models` | Открытый | Имена, версии и описания подключённых моделей |
 | `GET /health` | Открытый | Готовность после загрузки моделей и проверки соединения с БД |
+| `GET /stats` | Открытый | Число успешных предсказаний в истории и квантили времени инференса (`p50_ms`, `p95_ms`) |
 | `POST /token` | Логин и пароль | JWT по полям формы `username` и `password` |
 | `POST /forward` | JWT | Принимает `multipart/form-data` с обязательными полями `file` и `model`. Возвращает `201` и сводку |
 | `GET /history` | JWT | Страница истории команды от новых записей к старым |
@@ -132,7 +142,7 @@ curl -fsS -X DELETE "$BASE/history" -H "Authorization: Bearer $TOKEN"
 | `DELETE /history/{id}` | JWT | Удаление одной записи и её маски |
 | `DELETE /history` | JWT | Полная очистка истории команды и всех связанных масок |
 
-В сводке `model` и `model_version` указывают, какая модель выполнила расчёт. Поле `tumor_voxels` содержит количество единиц в маске, `volume_cm3` — их суммарный объём на сетке исходной КТ. Поле `mask_url` содержит относительный путь. Для скачивания нужен тот же заголовок авторизации.
+В сводке `model` и `model_version` указывают, какая модель выполнила расчёт. Поле `tumor_voxels` содержит количество единиц в маске, `volume_cm3` — их суммарный объём на сетке исходной КТ, `inference_ms` — время чтения снимка и расчёта модели в миллисекундах. Поле `mask_url` содержит относительный путь. Для скачивания нужен тот же заголовок авторизации.
 
 Неизвестная модель, фильтры при `DELETE /history` или нечитаемый снимок дают `400`, ошибка входа или отсутствующий/неверный/просроченный токен — `401`, неизвестная запись или маска — `404`, отсутствие обязательного поля или некорректные параметры запроса — `422`. На входе допускается до 300 млн вокселей. Если единицы длины в заголовке не указаны, сервис считает их миллиметрами.
 
@@ -192,7 +202,7 @@ curl -fsS -X DELETE "$BASE/history" -H "Authorization: Bearer $TOKEN"
 
 У сервиса собственные [pyproject.toml](pyproject.toml) и [poetry.lock](poetry.lock) для Python 3.12 и Poetry 2.5.1. Рабочий образ содержит только основные зависимости. В группу `dev` входят Ruff, mypy, pytest и HTTP-клиент для TestClient.
 
-Автоматические тесты ([tests/test_api.py](tests/test_api.py) и [tests/test_downloader.py](tests/test_downloader.py)) на `pytest` и `TestClient` используют отдельные тестовые данные, временную SQLite с миграциями Alembic и подмену моделей, поэтому скачивать веса не требуется. Тесты проверяют `GET /info` и `GET /models`, защиту JWT (`401`), ошибки валидации (`422` и `400`), основной сценарий `POST /forward` со скачиванием маски, фильтрацию и пагинацию `GET /history`, удаление записей (`DELETE /history`), а также кеширование и проверку SHA-256 загрузчиком.
+Автоматические тесты ([tests/test_api.py](tests/test_api.py) и [tests/test_downloader.py](tests/test_downloader.py)) на `pytest` и `TestClient` используют отдельные тестовые данные, временную SQLite с миграциями Alembic и подмену моделей, поэтому скачивать веса не требуется. Тесты проверяют `GET /info` и `GET /models`, защиту JWT (`401`), ошибки валидации (`422` и `400`), основной сценарий `POST /forward` со скачиванием маски, фильтрацию и пагинацию `GET /history`, удаление записей (`DELETE /history`), `GET /stats`, а также кеширование и проверку SHA-256 загрузчиком.
 
 Для проверки без установки Python и Poetry выполните из `cpt4` следующие команды:
 
