@@ -22,6 +22,14 @@ class Health(BaseModel):
     status: Literal["ok"] = "ok"
 
 
+class ServiceStats(BaseModel):
+    calls: int = Field(description="Число успешных предсказаний в истории")
+    p50_ms: float | None = Field(None, description="Медиана времени инференса в миллисекундах")
+    p95_ms: float | None = Field(
+        None, description="95-й процентиль времени инференса в миллисекундах"
+    )
+
+
 class Token(BaseModel):
     access_token: str
     token_type: Literal["bearer"] = "bearer"
@@ -36,6 +44,7 @@ class PredictionSummary(BaseModel):
     model_version: str | None
     tumor_voxels: int = Field(description="Число вокселей маски на исходной сетке КТ")
     volume_cm3: float = Field(description="Объём выделенной моделью области в см³")
+    inference_ms: float | None = Field(None, description="Время инференса в миллисекундах")
 
     @computed_field
     def mask_url(self) -> str:

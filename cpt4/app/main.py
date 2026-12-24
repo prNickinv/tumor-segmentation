@@ -34,8 +34,9 @@ from .schemas import (
     ModelInfo,
     PredictionSummary,
     ServiceInfo,
+    ServiceStats,
 )
-from .service import PredictionService, get_history
+from .service import PredictionService, get_history, get_stats
 
 
 @asynccontextmanager
@@ -90,6 +91,11 @@ def health(session: Database) -> Health:
     except SQLAlchemyError as error:
         raise HTTPException(503, "База данных недоступна") from error
     return Health()
+
+
+@app.get("/stats", summary="Число успешных предсказаний и квантили времени инференса")
+def stats(session: Database) -> ServiceStats:
+    return get_stats(session)
 
 
 @protected.post(

@@ -21,6 +21,7 @@ class Prediction(Base):
     model_version: Mapped[str | None]
     tumor_voxels: Mapped[int]
     volume_cm3: Mapped[float]
+    inference_ms: Mapped[float | None]
 
 
 def database_url() -> URL:
